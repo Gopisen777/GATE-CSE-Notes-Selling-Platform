@@ -1,0 +1,161 @@
+/* -- CSS Reset & Base Variables -- */
+:root {
+    --bg-color: #0b0f19;
+    --text-main: #ffffff;
+    --text-muted: #94a3b8;
+    --accent-1: #8b5cf6;
+    --accent-2: #ec4899;
+    --accent-3: #f43f5e;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* -- Background Animations -- */
+.blob {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: -1;
+    opacity: 0.5;
+    animation: float 10s infinite ease-in-out alternate;
+}
+.shape1 { width: 400px; height: 400px; background: var(--accent-1); top: -100px; left: -100px; }
+.shape2 { width: 500px; height: 500px; background: var(--accent-2); bottom: -150px; right: -100px; animation-delay: 2s; opacity: 0.3; }
+
+@keyframes float {
+    0% { transform: translateY(0) scale(1); }
+    100% { transform: translateY(50px) scale(1.1); }
+}
+
+/* -- Navigation -- */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.5rem 5%; backdrop-filter: blur(12px);
+    background: rgba(11, 15, 25, 0.7); position: fixed;
+    width: 100%; top: 0; z-index: 100; border-bottom: 1px solid var(--glass-border);
+}
+.logo { font-family: 'Outfit', sans-serif; font-size: 1.8rem; font-weight: 900; letter-spacing: -1px; }
+.logo span { color: var(--accent-1); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { color: var(--text-main); text-decoration: none; font-weight: 500; transition: color 0.3s ease; }
+.nav-links a:hover { color: var(--accent-1); }
+.nav-buy-btn {
+    background: transparent; border: 2px solid var(--accent-1); color: white;
+    padding: 0.5rem 1.5rem; border-radius: 30px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;
+}
+.nav-buy-btn:hover { background: var(--accent-1); box-shadow: 0 0 15px var(--accent-1); }
+
+/* -- Glassmorphism Cards -- */
+.glass-card {
+    background: var(--glass-bg); backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border); border-radius: 20px;
+    padding: 2rem; box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* -- Hero Section -- */
+.hero {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 80vh; padding: 10rem 5% 4rem; text-align: center;
+    flex-direction: column;
+}
+.hero-content { max-width: 800px; }
+.hero-title { font-family: 'Outfit', sans-serif; font-size: 4rem; font-weight: 900; line-height: 1.1; margin-bottom: 1.5rem; }
+.gradient-text {
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero-subtitle { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; line-height: 1.6; }
+.hero-pricing { display: flex; align-items: center; justify-content: center; gap: 1rem; }
+.new-price { font-size: 3rem; font-weight: 800; color: #10b981; }
+
+.buy-button {
+    background: linear-gradient(45deg, var(--accent-1), var(--accent-2));
+    border: none; padding: 1.2rem 3rem; font-size: 1.2rem; font-weight: bold; color: white;
+    border-radius: 50px; cursor: pointer;
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.3); transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.buy-button:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(139, 92, 246, 0.5); }
+
+/* -- Subjects Section -- */
+.subjects { padding: 4rem 5%; }
+.section-header { text-align: center; margin-bottom: 4rem; }
+.section-header h2 { font-family: 'Outfit', sans-serif; font-size: 3rem; margin-bottom: 1rem; }
+.section-header p { color: var(--text-muted); font-size: 1.2rem; }
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.subject-card {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.subject-card:hover { transform: translateY(-8px); border-color: var(--accent-1); }
+.subject-card h3 { font-size: 1.6rem; margin-bottom: 1rem; font-family: 'Outfit', sans-serif; color: white; }
+.subject-features { list-style: none; margin-bottom: 2rem; flex-grow: 1; }
+.subject-features li { margin-bottom: 0.8rem; font-size: 1rem; color: #cbd5e1; }
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--glass-border);
+    padding-top: 1.5rem;
+}
+.price-val { font-size: 2rem; font-weight: 900; color: #10b981; }
+.subject-buy-btn {
+    background: transparent;
+    border: 2px solid var(--accent-2);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.subject-buy-btn:hover {
+    background: var(--accent-2);
+    box-shadow: 0 0 15px rgba(236, 72, 153, 0.4);
+}
+
+/* -- Features Section -- */
+.features { padding: 4rem 5% 8rem; text-align: center; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+.feature-card { text-align: left; transition: transform 0.3s ease; }
+.feature-card:hover { transform: translateY(-10px); }
+.feature-card .icon { font-size: 3rem; margin-bottom: 1.5rem; }
+.feature-card h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+.feature-card p { color: var(--text-muted); line-height: 1.6; }
+
+footer { text-align: center; padding: 2rem; border-top: 1px solid var(--glass-border); color: var(--text-muted); }
+
+/* -- SCROLL ANIMATIONS -- */
+.scroll-observe { opacity: 0; transition: all 1s ease-out; }
+.slide-up { transform: translateY(80px); }
+.slide-right { transform: translateX(-80px); }
+.slide-left { transform: translateX(80px); }
+.fade-in { transform: scale(0.95); }
+.scroll-observe.visible { opacity: 1; transform: translateY(0) translateX(0) scale(1); }
+
+/* ENTRY ANIMATIONS */
+.animate-slide-up { animation: slideUpEntry 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+@keyframes slideUpEntry { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title { font-size: 2.8rem; }
+    .nav-links { display: none; } /* Mobile nav simplification */
+}

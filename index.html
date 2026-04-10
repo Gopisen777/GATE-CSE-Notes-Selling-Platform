@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GATE CSE Master Notes</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Background Animated Gradients -->
+    <div class="blob shape1"></div>
+    <div class="blob shape2"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">GATE<span>CSE</span></div>
+        <ul class="nav-links">
+            <li><a href="#subjects">Subjects</a></li>
+            <li><a href="#features">Features</a></li>
+        </ul>
+        <button class="nav-buy-btn" onclick="document.getElementById('subjects').scrollIntoView({behavior: 'smooth'})">Get Notes</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content animate-slide-up">
+            <h1 class="hero-title">Individual Subject Mastery for <br> 
+               <span class="gradient-text">GATE CSE 2025</span>
+            </h1>
+            <p class="hero-subtitle">Meticulously handcrafted modular notes. Choose exactly what you need. Complete theory, short notes, and formula sheets combined.</p>
+            <div class="hero-pricing" style="margin-bottom: 2rem;">
+                <span class="new-price">₹99</span>
+                <span style="font-size: 1.2rem; margin-top: 10px; color: var(--text-muted)"> per subject</span>
+            </div>
+            <button class="buy-button" onclick="document.getElementById('subjects').scrollIntoView({behavior: 'smooth'})">View Subjects ↓</button>
+        </div>
+    </header>
+    
+    <!-- Categorized Subjects Section -->
+    <section class="subjects" id="subjects">
+        <div class="section-header scroll-observe slide-up">
+            <h2>Select Your Subject</h2>
+            <p>Every purchase includes the Main Notes + Short Notes + Quick Formula Sheet.</p>
+        </div>
+        
+        <div class="subjects-grid">
+            
+            <!-- DEMO NOTE SECTION -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="border: 2px solid var(--accent-1); background: rgba(139, 92, 246, 0.1);">
+                <h3>Full Demo Note Preview</h3>
+                <ul class="subject-features">
+                    <li>✔️ Sample PDF Document</li>
+                    <li><strong style="color:var(--accent-1)">✔️ See exactly how we organize notes</strong></li>
+                    <li><strong style="color:var(--text-muted)">✔️ Test the Razorpay flow</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹5</span>
+                    <button class="subject-buy-btn" data-subject="Demo Note" style="background: var(--accent-1);">Buy Demo for ₹5</button>
+                </div>
+            </div>
+
+            <!-- Subject 1 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.1s">
+                <h3>Data Structures & Algorithms</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Data Structures & Algorithms">Purchase</button>
+                </div>
+            </div>
+            
+            <!-- Subject 2 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.1s">
+                <h3>Operating Systems</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Operating Systems">Purchase</button>
+                </div>
+            </div>
+
+            <!-- Subject 3 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.2s">
+                <h3>Database Management</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="DBMS">Purchase</button>
+                </div>
+            </div>
+
+            <!-- Subject 4 -->
+            <div class="glass-card subject-card scroll-observe slide-up">
+                <h3>Computer Networks</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Computer Networks">Purchase</button>
+                </div>
+            </div>
+
+            <!-- Subject 5 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.1s">
+                <h3>Theory of Computation</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Theory of Computation">Purchase</button>
+                </div>
+            </div>
+
+            <!-- Subject 6 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.2s">
+                <h3>Compiler Design</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Compiler Design">Purchase</button>
+                </div>
+            </div>
+            
+            <!-- Subject 7 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.0s">
+                <h3>Digital Logic</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Digital Logic">Purchase</button>
+                </div>
+            </div>
+            
+             <!-- Subject 8 -->
+            <div class="glass-card subject-card scroll-observe slide-up" style="animation-delay: 0.1s">
+                <h3>Engineering Math</h3>
+                <ul class="subject-features">
+                    <li>✔️ Full In-Depth Notes</li>
+                    <li><strong style="color:var(--accent-1)">✔️ Short Note Included</strong></li>
+                    <li><strong style="color:var(--accent-2)">✔️ Master Formula Sheet</strong></li>
+                </ul>
+                <div class="price-row">
+                    <span class="price-val">₹99</span>
+                    <button class="subject-buy-btn" data-subject="Engineering Math">Purchase</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section with Scroll Animations -->
+    <section class="features" id="features">
+        <div class="section-header scroll-observe slide-up">
+            <h2>Why Choose These Notes?</h2>
+            <p>Perfectly crafted for the elite 1% rankers.</p>
+        </div>
+        
+        <div class="feature-grid">
+            <div class="feature-card glass-card scroll-observe slide-right">
+                <div class="icon">💻</div>
+                <h3>Complete Syllabus</h3>
+                <p>Every single GATE CSE topic covered in absolute detail with colorful diagrams.</p>
+            </div>
+            <div class="feature-card glass-card scroll-observe slide-up">
+                <div class="icon">🚀</div>
+                <h3>Shortcut Tricks</h3>
+                <p>Learn specialized formulas and tricks to solve questions 5x faster.</p>
+            </div>
+            <div class="feature-card glass-card scroll-observe slide-left">
+                <div class="icon">🔥</div>
+                <h3>PYQ Integration</h3>
+                <p>Previous year questions mapped directly into theoretical concepts.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 GATE CSE Master Notes. All rights reserved.</p>
+    </footer>
+
+    <!-- Razorpay Checkout Script -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
